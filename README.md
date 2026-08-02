@@ -1,4 +1,4 @@
-# 📚 Research Papers
+# 📚 Mini Research Papers
 
 Welcome to my research repository!
 
@@ -17,9 +17,9 @@ B.Tech in Artificial Intelligence & Machine Learning
 
 ## 📄 Publications
 
-| No. | Title | Status | DOI |
-|:---:|-------|:------:|:---:|
-| 1 |How AI Chatbots Remember Context| Published | https://doi.org/10.5281/zenodo.21757843 |
+| No. | Title | Description | Status | DOI |
+|:---:|-------|-------------|:------:|:---:|
+| 1 |How AI Chatbots Remember Context|Explores how AI chatbots use context windows, memory, and retrieval systems to maintain meaningful conversations.| Published | https://doi.org/10.5281/zenodo.21757843 |
 
 > This table will be updated as new papers are published.
 
@@ -40,20 +40,14 @@ B.Tech in Artificial Intelligence & Machine Learning
 ## 📂 Repository Structure
 
 ```
-Research-Papers/
+Mini_Research_Papers/
 │
 ├── README.md
 ├── LICENSE
-│
-├── Paper-01/
-│   ├── paper.pdf
-│   ├── README.md
-│   └── assets/
-│
-├── Paper-02/
-│   ├── paper.pdf
-│   └── README.md
-│
+├── Paper 1 - Title.pdf
+├── Paper 2 - Title.pdf
+├── Paper 3 - Title.pdf
+├── Paper 4 - Title.pdf
 └── ...
 ```
 
